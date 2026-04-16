@@ -1,0 +1,369 @@
+{
+  "title": "TheFinch Home (Clone Starter)",
+  "type": "page",
+  "version": "0.4",
+  "page_settings": {
+    "hide_title": "yes",
+    "background_background": "classic",
+    "background_color": "#0F172A"
+  },
+  "content": [
+    {
+      "id": "a1b2c3d4",
+      "elType": "section",
+      "settings": {
+        "background_background": "gradient",
+        "background_color": "#0F172A",
+        "background_color_b": "#111827",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "aa11bb22",
+          "elType": "column",
+          "settings": {
+            "_column_size": 60
+          },
+          "elements": [
+            {
+              "id": "w0000001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Crafting Impactful Visuals with AI-Led UI UX Design Agency",
+                "size": "xxl",
+                "title_color": "#FFFFFF"
+              }
+            },
+            {
+              "id": "w0000002",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "We merge creativity with artificial intelligence and craft intuitive UI-UX designs that push boundaries while staying conversion-focused.",
+                "text_color": "#CBD5E1"
+              }
+            },
+            {
+              "id": "w0000003",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "LET'S TALK",
+                "link": {
+                  "url": "#contact"
+                },
+                "size": "lg",
+                "button_text_color": "#0F172A",
+                "background_color": "#FDE047",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "999",
+                  "right": "999",
+                  "bottom": "999",
+                  "left": "999",
+                  "isLinked": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "cc33dd44",
+          "elType": "column",
+          "settings": {
+            "_column_size": 40
+          },
+          "elements": [
+            {
+              "id": "w0000004",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://thefinch.design/wp-content/uploads/2025/04/Vector-26.png"
+                },
+                "image_size": "large"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "secstats1",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#111827",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "right": "0",
+          "bottom": "60",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "stcol001",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25
+          },
+          "elements": [
+            {
+              "id": "st100001",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 5,
+                "number_suffix": "+",
+                "title": "Years of Excellence",
+                "title_color": "#E5E7EB",
+                "number_color": "#FDE047"
+              }
+            }
+          ]
+        },
+        {
+          "id": "stcol002",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25
+          },
+          "elements": [
+            {
+              "id": "st100002",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 94,
+                "number_suffix": "%",
+                "title": "Success Rate",
+                "title_color": "#E5E7EB",
+                "number_color": "#FDE047"
+              }
+            }
+          ]
+        },
+        {
+          "id": "stcol003",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25
+          },
+          "elements": [
+            {
+              "id": "st100003",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 200,
+                "number_suffix": "+",
+                "title": "Projects Delivered",
+                "title_color": "#E5E7EB",
+                "number_color": "#FDE047"
+              }
+            }
+          ]
+        },
+        {
+          "id": "stcol004",
+          "elType": "column",
+          "settings": {
+            "_column_size": 25
+          },
+          "elements": [
+            {
+              "id": "st100004",
+              "elType": "widget",
+              "widgetType": "counter",
+              "settings": {
+                "starting_number": 0,
+                "ending_number": 20,
+                "number_suffix": "+",
+                "title": "Creative Mavericks",
+                "title_color": "#E5E7EB",
+                "number_color": "#FDE047"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "svcsec001",
+      "elType": "section",
+      "settings": {
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "svccol01",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "svcH001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Outcome-Driven UI UX For Visionary Leaders",
+                "size": "xl"
+              }
+            },
+            {
+              "id": "svcL001",
+              "elType": "widget",
+              "widgetType": "icon-list",
+              "settings": {
+                "icon_list": [
+                  {
+                    "text": "Develop brand identity with logo, colors, typography & imagery"
+                  },
+                  {
+                    "text": "Craft digital experiences that make your customers happy"
+                  },
+                  {
+                    "text": "Build trust & drive conversions with resonant UI"
+                  },
+                  {
+                    "text": "Create standout products that blend creativity and strategy"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "testi0001",
+      "elType": "section",
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#F8FAFC",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "testcol01",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "testH001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Our Clients Says It All",
+                "size": "xl"
+              }
+            },
+            {
+              "id": "testW001",
+              "elType": "widget",
+              "widgetType": "testimonial",
+              "settings": {
+                "testimonial_content": "TheFinch surpassed expectations with perfect aesthetic alignment with our UI/UX goals, with valuable recommendations throughout the project.",
+                "testimonial_name": "Ted Kasten",
+                "testimonial_job": "CEO, First Pick Labs, Inc."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contact01",
+      "elType": "section",
+      "settings": {
+        "_id": "contact",
+        "background_background": "classic",
+        "background_color": "#0F172A",
+        "padding": {
+          "unit": "px",
+          "top": "70",
+          "right": "0",
+          "bottom": "70",
+          "left": "0",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "contcol01",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "contH001",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Let’s Build Something Bold",
+                "size": "xl",
+                "title_color": "#FFFFFF"
+              }
+            },
+            {
+              "id": "contT001",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "Email: sales@thefinch.design | Call: +91 77779 97049",
+                "text_color": "#CBD5E1"
+              }
+            },
+            {
+              "id": "contB001",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "GET INQUIRY NOW",
+                "size": "lg",
+                "link": {
+                  "url": "https://thefinch.design/contact-us/"
+                },
+                "button_text_color": "#0F172A",
+                "background_color": "#FDE047"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
